@@ -3,17 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ilhabela Bicos — baixar o aplicativo (versão 1.0.6)</title>
+<title>Ilhabela Bicos — baixar o aplicativo (versão 1.0.8)</title>
 <meta name="description" content="Ilhabela Bicos: quem quer fazer bico encontra quem quer contratar, aqui em Ilhabela (SP). Baixe o aplicativo para Android.">
 <!--
   ============================================================
-  PARA PUBLICAR (Gabriel):
+  PARA PUBLICAR (Gabriel) — só depois da aprovação da prévia:
   Página publicada: https://ilhabelabicos.github.io/ilhabela-bicos-download/
+  (repositório público ilhabelabicos/ilhabela-bicos-download; este
+  arquivo vira o index.html de lá, junto com ilhabela-bicos.apk e
+  versao.json na mesma pasta.)
   1) Botão "Baixar o aplicativo" aponta para https://ilhabelabicos.github.io/ilhabela-bicos-download/ilhabela-bicos.apk
   2) QR code real embutido (PNG base64, fundo branco) apontando
-     para o endereço desta página.
-  3) A cada versão nova, confira o número da versão na página
-     (busque por "1.0.6") e troque o link do APK.
+     para o endereço desta página (ilhabelabicos, endereço novo).
+  3) ORDEM a cada versão nova: primeiro o APK novo assinado no
+     lugar do antigo, depois esta página com a versão nova e por
+     último o versao.json com a versão nova — tudo junto, senão o
+     aviso de atualização do app aponta para o que ainda não existe.
+     Confira o número da versão na página (busque por "1.0.8").
   ============================================================
 -->
 <style>
@@ -111,6 +117,19 @@
     margin:0 auto .7rem; border-radius:1rem; background:#ffffff;
     display:block; padding:0;
   }
+  .seguranca{
+    background:var(--cartao); border:1px solid var(--borda);
+    border-top:.35rem solid var(--turquesa); border-radius:1.25rem;
+    padding:1.1rem 1.1rem .6rem; box-shadow:var(--sombra);
+  }
+  .seguranca .intro{color:var(--suave); font-size:.95rem; margin-bottom:.6rem}
+  .seguranca ul{list-style:none}
+  .seguranca li{position:relative; padding:0 0 .75rem 1.9rem; font-size:.95rem}
+  .seguranca li::before{
+    content:"🛡️"; position:absolute; left:0; top:.05rem; font-size:1rem;
+  }
+  .seguranca strong{display:block}
+  .seguranca span{color:var(--suave)}
   footer{text-align:center; color:var(--suave); font-size:.9rem; margin-top:2.4rem}
   footer .frase{font-weight:700; color:var(--texto)}
 </style>
@@ -129,14 +148,14 @@
 
   <div class="selos">
     <span class="selo teste">🧪 Teste fechado</span>
-    <span class="selo">Versão 1.0.6 · assinada</span>
+    <span class="selo">Versão 1.0.8 · assinada</span>
     <span class="selo">Android</span>
     <span class="selo">Só Ilhabela (SP)</span>
   </div>
 
   <a class="baixar" id="botao-baixar" href="https://ilhabelabicos.github.io/ilhabela-bicos-download/ilhabela-bicos.apk" download>⬇️ Baixar o aplicativo</a>
   <p class="baixar-nota">Arquivo APK para Android, fora da Play Store por enquanto.<br>
-  Se o botão ainda não baixar, o link desta versão está sendo preparado — peça o arquivo a quem te convidou.</p>
+  Quem já tem o app assinado instala esta versão por cima, sem perder a conta.</p>
 
   <div class="aviso">
     <strong>Versão de teste fechado.</strong> O Ilhabela Bicos está sendo testado
@@ -168,6 +187,51 @@
   </section>
 
   <section>
+    <h2>🛡️ Cuide da sua segurança</h2>
+    <div class="seguranca">
+      <p class="intro">O Ilhabela Bicos aproxima pessoas da ilha — e, como em
+      qualquer encontro com gente nova, alguns cuidados simples deixam tudo
+      mais tranquilo para todo mundo:</p>
+      <ul>
+        <li>
+          <strong>Não coloque dados sensíveis no app</strong>
+          <span>Documento, senha e dados bancários não são pedidos no cadastro
+          nem na descrição do seu perfil. Se alguém pedir, desconfie.</span>
+        </li>
+        <li>
+          <strong>Nunca passe senha ou código para ninguém</strong>
+          <span>Senha da conta, código de e-mail ou SMS e dados bancários são
+          só seus — nem quem disser ser do Ilhabela Bicos pode pedir. A gente
+          nunca pede essas coisas.</span>
+        </li>
+        <li>
+          <strong>Atenção ao falar com outra pessoa fora do app</strong>
+          <span>O WhatsApp só é liberado depois do aceite. Mesmo assim, combine
+          os detalhes com calma e desconfie de conversa que pressiona você ou
+          pede algo estranho.</span>
+        </li>
+        <li>
+          <strong>Combine encontro em local seguro e avise alguém</strong>
+          <span>Prefira lugar público ou movimentado no primeiro encontro e
+          conte para alguém de confiança onde você vai, com quem e a que horas.</span>
+        </li>
+        <li>
+          <strong>Desconfie de pedido de dinheiro ou taxa</strong>
+          <span>Quem quer fazer bico nunca paga para usar o app. Pedido de taxa
+          para trabalhar, pagamento adiantado ou “depósito para garantir a vaga”
+          é sinal de golpe — não pague.</span>
+        </li>
+        <li>
+          <strong>Suspeitou de algo? Denuncie pelo app</strong>
+          <span>No perfil ou no anúncio tem o botão de denunciar. Denunciar ajuda
+          a proteger você e todo mundo da ilha — e você não precisa continuar a
+          conversa com quem te deixou desconfortável.</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
     <h2>Como instalar no Android</h2>
     <div class="cartao">
       <ol class="passos">
@@ -176,10 +240,12 @@
           <span>Toque em “Baixar o aplicativo” aqui em cima e aguarde o download terminar.</span>
         </li>
         <li>
-          <strong>Se já tem uma versão antiga, desinstale antes</strong>
-          <span>Quem tinha a versão de teste antiga desinstala uma vez; daqui pra frente as atualizações instalam por cima, sem perder a conta
-          (segure o ícone do app → Desinstalar). Sua conta e seus dados ficam salvos
-          na nuvem — é só entrar de novo com seu e-mail e senha.</span>
+          <strong>Já tem o app? Instale por cima</strong>
+          <span>Quem já tem uma versão assinada instala esta por cima, sem
+          desinstalar e sem perder a conta. Só quem tinha a versão de teste
+          bem antiga, sem assinatura, desinstala uma vez antes (segure o ícone
+          do app → Desinstalar) — a conta e os dados ficam salvos na nuvem,
+          é só entrar de novo com e-mail e senha.</span>
         </li>
         <li>
           <strong>Abra o arquivo baixado</strong>
@@ -216,19 +282,10 @@
 
   <footer>
     <p class="frase">Aplicativo criado e pensado para o pessoal de Ilhabela.</p>
-    <p>Ilhabela Bicos · versão 1.0.6 · teste fechado para Android</p>
+    <p>Ilhabela Bicos · versão 1.0.8 · teste fechado para Android</p>
     <p>O aplicativo apenas aproxima quem oferece um bico e quem procura uma pessoa
     para realizá-lo; a combinação e o pagamento são diretos entre as partes.</p>
   </footer>
 </main>
-<script>
-  // Se o link ainda for o placeholder, avisa em vez de baixar nada.
-  document.getElementById('botao-baixar').addEventListener('click', function (e) {
-    if (this.getAttribute('href') === 'LINK-DO-APK-AQUI') {
-      e.preventDefault();
-      alert('O link de download desta versão ainda está sendo preparado. Peça o arquivo a quem te convidou para o teste.');
-    }
-  });
-</script>
 </body>
 </html>
